@@ -1,0 +1,65 @@
+name: 잡일 집사 버그 제보
+description: 개인 훈련, 멘토링, 스카우트 추천 자동 폐기, 창, 설치 문제를 제보합니다.
+title: "[버그] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        설치 ZIP을 푼 폴더에서 게임을 끈 뒤 `Collect_Diagnostics.cmd`를 실행하면 바탕화면에 진단 ZIP이 생깁니다.
+        사용자 이름·PC 이름·폴더 경로·Steam ID·메일 주소는 가려지지만, GitHub는 첨부하는 순간 공개로 올라가므로 ZIP 안과 스크린샷을 먼저 확인해 주세요.
+  - type: input
+    id: mod-version
+    attributes:
+      label: 모드 버전
+      description: "예: v0.5.4 (집사 창의 설정 탭 맨 아래, 또는 진단 ZIP의 요약.txt)"
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: FM27 버전
+      description: 게임 메인 메뉴나 설정에 표시되는 버전
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 실행 환경
+      description: Windows 버전, 사용 중인 스킨, 함께 쓰는 다른 모드(진단 ZIP에 목록이 있으면 생략 가능)
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 어디에서 생긴 문제인가요?
+      options:
+        - 개인 훈련(역할 · 추가 집중)
+        - 멘토링 그룹
+        - 스카우트 추천 자동 폐기
+        - 창(안 열림, 화면 깨짐, 클릭 안 됨)
+        - 설치·설정·업데이트
+        - 게임이 느려지거나 멈춤
+        - 기타
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 생긴 일과 기대한 동작
+      description: 게임 안 날짜와 선수 이름을 같이 적어 주시면 기록에서 찾기 쉽습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 재현 순서
+      description: 문제가 생기기까지 한 조작을 순서대로 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 스크린샷과 진단 ZIP
+      description: 확인한 스크린샷과 진단 ZIP을 이 칸에 끌어다 놓아 주세요.
+    validations:
+      required: false
