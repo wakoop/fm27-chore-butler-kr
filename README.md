@@ -17,7 +17,7 @@ Football Manager 27 BepInEx 모드. 매번 손으로 눌러야 하는 **반복 �
 - Windows, Football Manager 27 — **Steam판**(27.1.1에서 확인) 또는 **PC 게임패스(Xbox 앱)판**, **게임 언어 한국어**
   - 게임패스판: 설치 스크립트가 `XboxGames\Football Manager 27\Content`를 찾아 설치합니다. 모드에는 Steam 전용 부분이 없고 게임 명령도 실행 중에 이름으로 찾지만, 아직 게임패스판에서 직접 확인하지는 못했습니다. 문제가 있으면 알려 주세요.
   - 게임패스판에서 BepInEx를 넣은 뒤 *Sorry, something went wrong* 창이 뜨면: `winhttp.dll`·`doorstop_config.ini`·`.doorstop_version`·`BepInEx` 폴더를 지우고 Xbox 앱 → 관리 → 파일 → 확인 및 복구 → 다시 설치(다른 FM27 모드 사용자들이 알려 준 방법).
-- BepInEx 6 IL2CPP (be.793 이상). 설치한 뒤 게임을 한 번 켰다 꺼야 준비됩니다.
+- BepInEx 6 IL2CPP (**be.791 이상**). 설치한 뒤 게임을 한 번 켰다 꺼야 준비됩니다. 더 오래된 BepInEx(예: be.755)에서는 게임 값을 읽지 못해 창이 '읽는 중'에서 멈춥니다 — 창과 설치 스크립트가 알려 줍니다.
 
 ## 설치
 
