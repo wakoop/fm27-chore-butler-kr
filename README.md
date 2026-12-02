@@ -26,6 +26,15 @@ Football Manager 27 BepInEx 모드. 매번 손으로 눌러야 하는 **반복 �
 
 직접 설치하려면 ZIP의 `files\BepInEx` 폴더를 게임 폴더(`fm.exe`가 있는 곳)에 덮어 넣으면 됩니다.
 
+### 맥 (시험 지원)
+
+v0.6.4부터 맥에서도 돌아가도록 고쳤지만, 제작자가 맥에서 직접 확인하지는 못했습니다. 되는 것·안 되는 것을 알려 주시면 고치겠습니다.
+
+- 필요한 것: **애플 실리콘 맥(M1 이상) + Steam판**, 그리고 커뮤니티의 [FM27용 맥 BepInEx](https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified). 인텔 맥과 Epic판은 그 BepInEx가 지원하지 않습니다.
+- 설치: ZIP을 풀고 FM27을 끈 뒤 `Install_Mac.command`를 더블클릭합니다(게임 폴더와 FM27-BepInEx를 찾아 플러그인 파일만 복사, 이전 버전은 보관). macOS가 열기를 막으면 터미널에 `/bin/bash `를 입력하고 그 파일을 끌어다 놓은 뒤 Return. 직접 하려면 ZIP의 `files/BepInEx/plugins/FM27ChoreButler` 폴더를 `(게임 폴더)/FM27-BepInEx/BepInEx/plugins/`에 복사합니다. `.cmd` 스크립트는 윈도우용입니다.
+- 창 열기: `control + shift + F8` (F8이 기능 키로 동작하면 `fn`도 함께). 자세한 것은 ZIP의 `맥에서 설치하기.txt`.
+- 문제 제보에는 `FM27-BepInEx/BepInEx/LogOutput.log`와 `FM27-BepInEx/BepInEx/FM27ChoreButler/logs`의 그날 파일을 붙여 주세요.
+
 **자동 업데이트**: 게임을 켜고 30초 뒤 새 버전을 한 번 확인해 받아 두고, 다음 실행 때 적용합니다. 보내는 정보는 없습니다. 끄려면 cfg의 `AutoUpdate = false`.
 
 ## 쓰는 법
